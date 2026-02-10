@@ -1,0 +1,70 @@
+name: windrivee
+description: "A new Flutter project."
+
+# Prevents accidental publishing to pub.dev.
+publish_to: 'none'
+
+# Version and build number for your application.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"  # Compatible avec Flutter 3.29.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sizer: ^2.0.15
+
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # State Management
+  flutter_bloc: ^9.1.0
+
+  # Local Storage & Preferences
+  shared_preferences: ^2.2.3
+
+  # HTTP & Networking
+  dio: ^5.4.3+1
+
+  # Firebase (Si tu l'utilises)
+  firebase_core: ^3.12.1
+  firebase_auth: ^5.5.1
+  cloud_firestore: ^5.6.5
+
+  # Form & Validation
+  flutter_form_builder: ^10.0.0
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Responsive UI
+
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Recommended lints for good coding practices
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo-removebg-preview.png
+    - assets/images/background-acceuil.png
+    - assets/images/background-login.png
+    - assets/images/logo-windrive.png
+  # Fonts
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-VariableFont_wght.ttf
+        - asset: assets/fonts/Montserrat-Italic-VariableFont_wght.ttf
+          weight: 700
